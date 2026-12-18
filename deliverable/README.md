@@ -3,7 +3,9 @@
 This code-only copy contains dataset rendering code, the fixed rendering plan and dataset manifest, VGGT inference/evaluation code, and one Colab notebook. Data set and results can be found at: 
 
 rendered RGB inputs: https://drive.google.com/file/d/13dfLCyY6S4PLDNrMaQaCDBiXlYu3GItB/view?usp=drive_link
+
 ground truth data: https://drive.google.com/file/d/1D_1Wd391mC91-Ckd3ejN2v3h3_tRuyI8/view?usp=drive_link
+
 Results: https://drive.google.com/drive/folders/1TvaqXGLGrye8SFroQRjLWYXK6y94AuDF?usp=drive_link, 
 ## Run the experiment
 
