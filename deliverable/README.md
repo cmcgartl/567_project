@@ -1,7 +1,10 @@
 # VGGT parallax experiment
 
-This code-only copy contains dataset rendering code, the fixed rendering plan and dataset manifest, VGGT inference/evaluation code, and one Colab notebook. The large `Dataset/Inputs/` and `Dataset/Assets/` directories are omitted; use the existing dataset on Google Drive. The experiment has 149 anchors, ten translation conditions per anchor, and ten RGB inputs per condition: 1,490 sequences and 14,900 image references. VGGT processes each ten-image sequence jointly; only frame 00 is saved and scored.
+This code-only copy contains dataset rendering code, the fixed rendering plan and dataset manifest, VGGT inference/evaluation code, and one Colab notebook. Data set and results can be found at: 
 
+rendered RGB inputs: https://drive.google.com/file/d/13dfLCyY6S4PLDNrMaQaCDBiXlYu3GItB/view?usp=drive_link
+ground truth data: https://drive.google.com/file/d/1D_1Wd391mC91-Ckd3ejN2v3h3_tRuyI8/view?usp=drive_link
+Results: https://drive.google.com/drive/folders/1TvaqXGLGrye8SFroQRjLWYXK6y94AuDF?usp=drive_link, 
 ## Run the experiment
 
 Use `Colab/vggt_experiment.ipynb` on branch `experiment_deliverable`, after committing and pushing the code. Set `PART_ID` to your fixed assignment (1–4), and edit the dataset and results paths. The assignments contain 38/37/37/37 anchors, respectively.
