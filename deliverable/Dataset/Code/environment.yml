@@ -1,0 +1,11 @@
+name: replica-parallax-render
+channels:
+  - conda-forge
+  - aihabitat
+dependencies:
+  - python=3.9
+  - habitat-sim=0.3.3
+  - withbullet
+  - numpy=1.26.4
+  - pillow=11.3.0
+  - numpy-quaternion=2023.0.4
